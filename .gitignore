@@ -1,0 +1,9 @@
+# Build outputs
+build/
+*.apk
+*.idsig
+# Local config (machine-specific, may contain secrets)
+local.properties
+gradle.properties
+# Gradle
+.gradle/
